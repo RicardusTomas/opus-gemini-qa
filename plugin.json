@@ -1,0 +1,17 @@
+{
+  "name": "opus-gemini-qa",
+  "displayName": "Opus + Gemini QA Orchestrator",
+  "version": "1.0.0",
+  "description": "Orquestra demandas com Claude Opus 5.5 como orquestrador e QA (com loop de devolução) e Gemini 4 Hydrogen como executor isolado em Git worktree via gemini CLI ou agy CLI.",
+  "author": {
+    "name": "Ricardo Tomas",
+    "url": "https://github.com/RicardusTomas"
+  },
+  "homepage": "https://github.com/RicardusTomas/opus-gemini-qa",
+  "repository": "https://github.com/RicardusTomas/opus-gemini-qa",
+  "suggestedPrompts": [
+    "Use opus-gemini-qa para implementar esta demanda com revisão de QA",
+    "Verifique o ambiente do opus-gemini-qa (doctor)",
+    "Orquestre uma refatoração delegando a execução para o Gemini em worktree isolado"
+  ]
+}

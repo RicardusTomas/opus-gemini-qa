@@ -1,0 +1,11 @@
+{
+  "name": "opus-gemini-qa",
+  "description": "Orquestra demandas com Claude Opus 5.5 como orquestrador e QA (com loop de devolução) e Gemini 4 Hydrogen como executor isolado em Git worktree via gemini CLI ou agy CLI.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Ricardo Tomas",
+    "email": "vinevid@gmail.com",
+    "url": "https://github.com/RicardusTomas"
+  },
+  "repository": "https://github.com/RicardusTomas/opus-gemini-qa"
+}
