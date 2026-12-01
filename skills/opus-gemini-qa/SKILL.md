@@ -15,7 +15,7 @@ Esta skill padroniza o fluxo de trabalho da equipe dividindo responsabilidades e
 
 | Variável de ambiente | Padrão | Descrição |
 | --- | --- | --- |
-| `OPUS_GEMINI_CLI` | `auto` | `gemini`, `agy`, ou `auto` (prefere `gemini`, fallback `agy`) |
+| `OPUS_GEMINI_CLI` | `auto` | `agy`, `gemini`, ou `auto` (prefere `agy`, fallback `gemini`) |
 | `OPUS_GEMINI_MODEL` | `gemini-4-hydrogen` | Modelo do executor (ex.: `gemini-4-hydrogen`, `gemini-2.5-pro`, `gemini-3.5-flash`) |
 | `OPUS_GEMINI_APPROVAL_MODE` | `auto_edit` | Modo do `gemini` CLI: `auto_edit` (padrão seguro), `plan` ou `yolo` |
 | `OPUS_GEMINI_MAX_ROUNDS` | `3` | Máximo de rodadas de execução + devolução de QA antes de escalar ao humano |

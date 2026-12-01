@@ -133,16 +133,16 @@ def list_gemini_models(gemini_cmd: List[str]) -> Tuple[List[str], Optional[str]]
 
 def choose_cli(requested: str) -> Tuple[Optional[str], Optional[List[str]]]:
     req = (requested or "auto").lower()
-    if req in ("gemini", "auto"):
-        cmd = resolve_executable("gemini")
-        if cmd:
-            return "gemini", cmd
-        if req == "gemini":
-            return None, None
     if req in ("agy", "auto"):
         cmd = resolve_executable("agy")
         if cmd:
             return "agy", cmd
+        if req == "agy":
+            return None, None
+    if req in ("gemini", "auto"):
+        cmd = resolve_executable("gemini")
+        if cmd:
+            return "gemini", cmd
     return None, None
 
 
@@ -357,6 +357,7 @@ def cmd_run(args: argparse.Namespace) -> int:
             model,
             "--approval-mode",
             approval_mode,
+            "--skip-trust",
             "-o",
             "text",
             "-p",
@@ -418,6 +419,9 @@ def cmd_run(args: argparse.Namespace) -> int:
         untracked = get_untracked_files(worktree)
 
     parsed = parse_executor_contract(stdout)
+    stderr_preview = ""
+    if exit_code != 0 and stderr.strip():
+        stderr_preview = "\n".join(stderr.strip().splitlines()[-8:])
     round_result = {
         "round": round_num,
         "cli": cli_name,
@@ -429,6 +433,7 @@ def cmd_run(args: argparse.Namespace) -> int:
         "finishedAt": now_iso(),
         "stdoutLog": str(stdout_file),
         "stderrLog": str(stderr_file),
+        "stderrPreview": stderr_preview,
         "diffPatch": str(diff_file),
         "gitStatus": git_status,
         "diffStat": diff_stat,

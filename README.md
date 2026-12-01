@@ -15,8 +15,8 @@ Skill e Plugin compatíveis com **Claude Code** e **Antigravity** para trabalhar
 1. **Python 3.9+** e **Git** no `PATH`.
 2. **Orquestrador:** Claude Code (`claude`) ou Antigravity.
 3. **Executor:**
-   - **Gemini CLI:** `npm install -g @google/gemini-cli` e rodar `gemini` para autenticar; **e/ou**
-   - **Antigravity CLI (`agy`):** instalado e autenticado.
+   - **Antigravity CLI (`agy`) *(recomendado)*:** instalado e autenticado (onde fica disponível o `gemini-4-hydrogen` para contas Google); **e/ou**
+   - **Gemini CLI (`gemini`):** `npm install -g @google/gemini-cli` usando `GEMINI_API_KEY` ou conta corporativa suportada.
 
 ---
 
